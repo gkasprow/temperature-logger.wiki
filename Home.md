@@ -1,5 +1,5 @@
 This piece of equipment was created to make the measurement of PCBs in enclosures possible.
-The device consists of the base module and adapters. It is possible to connect the sensor in several ways:
+The device consists of the base module and adapters. It is possible to connect the sensors in several ways:
 - directly using screw terminals
 - with long IDC cable. Length does not matter since the connectivity is with 4 wires
 - with 4 FFC/FPC jumpers. Each jumper supports up to 2 sensors. Jumpers up to 61cm are available
@@ -18,6 +18,9 @@ The base module consists of:
 - Ethernet port based on Wiznet chip with PoE
 - 6 buttons
 - SD and micro SD card reader
+- battery-backed RTC with RAM (MCP79411-I/SN)
+- 256kb EEPROM
+- 16Mb external FLASH
 - RTC with battery backup
 
 The enclosure consists of 2 parts and 5 buttons.
