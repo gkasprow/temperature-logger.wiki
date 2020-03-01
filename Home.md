@@ -4,6 +4,7 @@ The device consists of the base module and adapters. It is possible to connect t
 - with long IDC cable. Length does not matter since the connectivity is with 4 wires
 - with 4 FFC/FPC jumpers. Each jumper supports up to 2 sensors. Jumpers up to 61cm are available
 - combination of IDC cable and FFC/FPC jumpers.
+
 The main idea behind using the FFC/FPC jumpers is that they can be easily inserted using enclosure slots and do not affect the airflow.
 
 The power supply is very flexible and supports
@@ -14,6 +15,7 @@ The power supply is very flexible and supports
 The base module consists of:
 - ARM CPU compatible with Arduino M0,
 - 8 x MAX31865ATP+ PT to digital converters, 
+- 8 switches for selection of PT100/PT1000 sensors
 - low cost 1.8" TFT display
 - Ethernet port based on Wiznet chip with PoE
 - 6 buttons
