@@ -28,4 +28,5 @@ It was designed for 3d-printing.
 
 The PT100/PT1000 sensors are available in multiple forms and can be also directly soldered to the FFC jumpers. Alternatively, if there is enough space, they can be soldered to the tiny PCB adapters
 
+![](https://github.com/gkasprow/temperature-logger/blob/master/DOC/render.jpg)
 
